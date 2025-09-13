@@ -1,0 +1,11 @@
+transformers==4.32.1
+openai==0.28.0 # since openai.Moderation is no longer supported in openai>=1.0.0 
+accelerate==0.24.1
+google-api-python-client
+detoxify
+textattack[tensorflow]==0.3.9
+pandas==2.0.3
+scipy==1.10.1
+requests
+numpy==1.24.4
+OpenAttack==2.1.1
